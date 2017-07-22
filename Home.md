@@ -1,8 +1,8 @@
-##Goal: Assistant
+# Goal: Assistant
 
-##Dependencies
+## Dependencies
 
-##Instructions
+## Instructions
 - install snowboy.kitt
 -- github.com/kitt-ai/snowboy
 
